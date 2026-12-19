@@ -1,8 +1,8 @@
 # 💫 About Me:
-#<br><br>Hi, I'm **Kabin Ghimire**, a student from Nepal with a strong interest in Artificial Intelligence Engineering, software development, and modern technology.<br><br>I'm currently learning and exploring the world of AI, building applications, experimenting with Large Language Models (LLMs), and discovering new ways to use technology to solve real-world problems.<br><br>I have knowledge of several programming and web development technologies, including **C++, C#, Node.js, HTML, and CSS**. I enjoy exploring new technologies, developing creative projects, and improving my technical skills through hands-on experience.<br><br>### What I Do<br><br>- Explore Artificial Intelligence and AI Engineering.<br>- Experiment with LLMs and open-source AI models.<br>- Explore and integrate different AI APIs.<br>- Build websites, applications, and digital projects.<br>- Learn software development and programming.<br>- Discover useful AI tools, platforms, and technologies.<br><br>### Explore My Website<br><br>This website is also a place to discover more than just my profile. You can explore collections of **LLMs, open-source AI models, AI tools, applications, useful resources, and other interesting technologies**.<br><br>### My Goal<br><br>My goal is to become a skilled AI Engineer and software developer, continuously learn new technologies, and build useful applications that make a difference.<br><br>**Always learning. Always building. Always exploring.**<br><br>— Kabin Ghimire<br>
+# <br><br>Hi, I'm **Kabin Ghimire**, a student from Nepal with a strong interest in Artificial Intelligence Engineering, software development, and modern technology.<br><br>I'm currently learning and exploring the world of AI, building applications, experimenting with Large Language Models (LLMs), and discovering new ways to use technology to solve real-world problems.<br><br>I have knowledge of several programming and web development technologies, including **C++, C#, Node.js, HTML, and CSS**. I enjoy exploring new technologies, developing creative projects, and improving my technical skills through hands-on experience.<br><br>### What I Do<br><br>- Explore Artificial Intelligence and AI Engineering.<br>- Experiment with LLMs and open-source AI models.<br>- Explore and integrate different AI APIs.<br>- Build websites, applications, and digital projects.<br>- Learn software development and programming.<br>- Discover useful AI tools, platforms, and technologies.<br><br>### Explore My Website<br><br>This website is also a place to discover more than just my profile. You can explore collections of **LLMs, open-source AI models, AI tools, applications, useful resources, and other interesting technologies**.<br><br>### My Goal<br><br>My goal is to become a skilled AI Engineer and software developer, continuously learn new technologies, and build useful applications that make a difference.<br><br>**Always learning. Always building. Always exploring.**<br><br>— Kabin Ghimire<br>
 
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/kabinghimire565) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@KabinXD) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kabinghimire565@gmail.com) 
 
 # 💻 Tech Stack:
@@ -12,7 +12,7 @@
 ![](https://streak-stats.demolab.com/?user=Kabin909&theme=transparent&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kabin909&theme=transparent&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
+# 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Kabin909&theme=transparent&no-frame=false&no-bg=false&margin-w=4)
 
 ### 🔝 Top Contributed Repo
