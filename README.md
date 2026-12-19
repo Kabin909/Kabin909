@@ -15,7 +15,7 @@
 # 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Kabin909&theme=transparent&no-frame=false&no-bg=false&margin-w=4)
 
-### 🔝 Top Contributed Repo
+# 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Kabin909&limit=5&theme=merko&combine_all_yearly_contributions=true)
 
 ---
